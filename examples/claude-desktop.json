@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "memory-validity": {
+      "command": "node",
+      "args": ["/absolute/path/to/mcp-memory-validity/server.mjs"],
+      "env": {
+        "MEMORY_DIR": "/absolute/path/to/memory"
+      }
+    }
+  }
+}

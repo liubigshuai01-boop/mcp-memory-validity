@@ -1,0 +1,15 @@
+# Example: load mcp-memory-validity as a plugin in a DeepSeek Harness (DSH) profile.
+# Merge this "- insert:" entry into your profile's cordis.patch.yml, then reload/restart DSH.
+# Replace the two /absolute/path/... placeholders with real paths.
+- insert:
+    - id: mcp-memory-validity
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: memory-validity
+        transport: stdio
+        command: node
+        args:
+          - /absolute/path/to/mcp-memory-validity/server.mjs
+        toolCallTimeoutMs: 60000
+        env:
+          MEMORY_DIR: /absolute/path/to/memory

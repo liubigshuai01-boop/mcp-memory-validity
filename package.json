@@ -1,0 +1,43 @@
+{
+  "name": "mcp-memory-validity",
+  "version": "0.1.0",
+  "description": "MCP server for file-based agent memory with fact validity windows and a correction audit trail.",
+  "type": "module",
+  "main": "core.mjs",
+  "exports": {
+    ".": "./core.mjs"
+  },
+  "bin": {
+    "memory-validity-mcp": "server.mjs"
+  },
+  "files": [
+    "core.mjs",
+    "server.mjs",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "examples"
+  ],
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "memory",
+    "agent-memory",
+    "llm",
+    "knowledge",
+    "validity",
+    "audit"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "zod": "^3.23.8"
+  }
+}
